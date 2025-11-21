@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "nombre": "Zona Refugio Principal" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-71.61, -33.04],
+            [-71.60, -33.04],
+            [-71.60, -33.03],
+            [-71.61, -33.03],
+            [-71.61, -33.04]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "nombre": "Cota Alta de Evacuación" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-71.55, -33.06],
+            [-71.54, -33.06],
+            [-71.54, -33.05],
+            [-71.55, -33.05],
+            [-71.55, -33.06]
+          ]
+        ]
+      }
+    }
+  ]
+}

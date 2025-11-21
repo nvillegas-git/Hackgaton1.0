@@ -1,0 +1,189 @@
+
+/* --- Base y Contenedor Principal --- */
+body {
+    margin: 0;
+    font-family: 'Inter', Arial, sans-serif;
+    background-color: #f4f6f8; /* Fondo neutro claro */
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.title {
+    font-size: 2.25rem; /* 36px */
+    font-weight: 700; /* Bold */
+    text-align: center;
+    color: #333;
+    margin-bottom: 32px;
+}
+
+/* --- Estructura de la App --- */
+.app-shell {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.app-header {
+    background: linear-gradient(90deg, #1565c0, #1976d2);
+    color: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.app-container {
+    flex: 1 1 auto;
+    padding: 24px 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.app-grid {
+    display: grid;
+    grid-template-columns: 380px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.panel {
+    min-width: 260px;
+}
+
+.map-area {
+    width: 100%;
+    min-height: 520px;
+}
+
+/* Responsive: en pantallas pequeñas se apila */
+@media (max-width: 900px) {
+    .app-grid {
+        grid-template-columns: 1fr;
+    }
+    .map-embed { height: 360px; }
+}
+
+/* --- Estilos de la Caja de Alerta --- */
+.alerta-box {
+    padding: 20px;
+    color: rgb(34, 34, 34);
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.08);
+    margin-bottom: 16px;
+    transition: background-color 0.35s, transform 0.2s;
+}
+
+.alerta-box h2 {
+    font-size: 1.875rem; /* 30px */
+    font-weight: 800; /* Extra bold */
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Espacio entre ícono y texto */
+}
+
+.alerta-box p {
+    font-size: 1.125rem; /* 18px */
+    margin-top: 8px;
+}
+
+/* Colores de Riesgo */
+.riesgo-CARGANDO { background-color: #e3cf37; }
+.riesgo-ERROR { background-color: #b71c1c; }
+.riesgo-BAJO { background-color: #43a047; } /* Verde */
+.riesgo-MEDIO { background-color: #ffb300; } /* Amarillo/Naranja */
+.riesgo-ALTO { 
+    background-color: #d32f2f; /* Rojo */
+    animation: pulse 1.5s infinite; /* Animación para ALTO */
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(211, 47, 47, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(211, 47, 47, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(211, 47, 47, 0); }
+}
+
+/* Botón de Checklist */
+.checklist-button {
+    margin-top: 20px;
+    background-color: white;
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 9999px; 
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s;
+}
+
+.checklist-button:hover {
+    background-color: #e0e0e0;
+}
+
+/* --- Estilos de Checklist --- */
+.checklist-container {
+    margin-top: 18px;
+    padding: 18px;
+    border-top: 4px solid #1976d2; /* Azul */
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(16, 24, 40, 0.04);
+}
+
+.checklist-container h3 {
+    font-size: 1.5rem; /* 24px */
+    font-weight: bold;
+    color: #1565c0;
+    margin-bottom: 12px;
+}
+
+.checklist-container ul {
+    list-style: disc;
+    list-style-position: inside;
+    color: #555;
+    padding-left: 0;
+}
+
+.checklist-container li {
+    margin-bottom: 8px;
+}
+
+/* --- Estilos de Mapa --- */
+.map-container-wrapper {
+    margin-top: 0;
+    padding: 12px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+.map-container-wrapper h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.map-embed {
+    height: 100%;
+    min-height: 420px;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #e6eefb;
+}
+
+.map-footer {
+    margin-top: 16px;
+    color: #666;
+    font-size: 0.875rem;
+    font-style: italic;
+    text-align: center;
+}
+
+/* Importación de estilos de Leaflet */

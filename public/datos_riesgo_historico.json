@@ -1,0 +1,38 @@
+[
+  {
+    "lat": -33.00,
+    "lon": -71.50,
+    "riesgo": "ALTO",
+    "altura_max_m": 8.5,
+    "tiempo_llegada_min": 15,
+    "recomendacion": "Evacuar inmediatamente a zonas con cota superior a 30m. Peligro Crítico.",
+    "evento": "Sismo Valdivia 1960 (Mw 9.5)"
+  },
+  {
+    "lat": -33.05,
+    "lon": -71.55,
+    "riesgo": "MEDIO",
+    "altura_max_m": 3.2,
+    "tiempo_llegada_min": 30,
+    "recomendacion": "Seguir la ruta de evacuación más cercana y esperar instrucciones oficiales.",
+    "evento": "Tsunami de 2010 (Mw 8.8)"
+  },
+  {
+    "lat": -32.98,
+    "lon": -71.50,
+    "riesgo": "ALTO",
+    "altura_max_m": 7.8,
+    "tiempo_llegada_min": 18,
+    "recomendacion": "Peligro inmediato. El tiempo de evacuación es muy limitado.",
+    "evento": "Sismo Valdivia 1960 (Mw 9.5)"
+  },
+  {
+    "lat": -33.50,
+    "lon": -71.60,
+    "riesgo": "BAJO",
+    "altura_max_m": 0.5,
+    "tiempo_llegada_min": 90,
+    "recomendacion": "Mantenerse atento a las alertas oficiales. Riesgo bajo por topografía costera.",
+    "evento": "Marejada Extrema 1999"
+  }
+]
